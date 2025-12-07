@@ -1,0 +1,32 @@
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.dcp
+*.bit
+*.bin
+*.mcs
+*.prm
+*.exo
+*.hex
+*.ini
+*.xml
+*.txt
+*.zip
+*.html
+*.tcl
+
+# Vivado project directories (generated content)
+Final project.cache/
+Final project.hw/
+Final project.ip_user_files/
+Final project.runs/
+Final project.sim/
+.Xil/
+
+# Keep source files
+!Final project.srcs/
+!Final project.xpr
+!png and coe/
